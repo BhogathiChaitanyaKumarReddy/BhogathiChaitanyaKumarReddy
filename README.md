@@ -1,24 +1,62 @@
+# Hi, I'm Bhogathi Chaitanya Kumar Reddy
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chaitanya_kumar_reddy1) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/chaitanya18434) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhogathichaitanya@gmail.com) 
+<p align="left">
+  <a href="https://jobs-weld-nine.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jobs--weld--nine.vercel.app-1F3864?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/chaitanyakumarreddybhogathi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:bhogathichaitanya@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=BhogathiChaitanyaKumarReddy&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=BhogathiChaitanyaKumarReddy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=BhogathiChaitanyaKumarReddy&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=BhogathiChaitanyaKumarReddy&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BhogathiChaitanyaKumarReddy&limit=5&theme=dark&combine_all_yearly_contributions=true)
+```python
+class Candidate:
+    def __init__(self):
+        self.name = "Bhogathi Chaitanya Kumar Reddy"
+        self.role = "AI Intern @ ONYATRIPS (Sep 2026 - Present)"
+        self.education = "B.Tech CSE (AI) @ Amrita Vishwa Vidyapeetham (May 2027, CGPA: 7.5/10)"
+        self.certifications = [
+            "AWS Certified Cloud Practitioner",
+            "Microsoft Azure Essentials Professional Certificate",
+            "IBM Generative AI & Large Language Models",
+        ]
+        self.achievements = [
+            "Flipkart GRID 7.0 & 8.0 Semifinalist (Top 0.5%)",
+            "Odoo Hackathon 2024 Top 15 National Finalist (200+ Teams)",
+            "Hackellerate 2025 Top 20 National Finalist",
+            "JEE Mains 97% Qualifier & JEE Advanced Qualified",
+        ]
+        self.location = "Coimbatore, India (Open to Relocate)"
+```
 
 ---
-[![](https://komarev.com/ghpvc/?username=BhogathiChaitanyaKumarReddy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Core Technical Stack
+
+| Domain | Verified Technologies |
+| :--- | :--- |
+| **Programming & Web** | Python (DSA & OOP), JavaScript, HTML5, CSS3 |
+| **AI, GenAI & RAG** | PyTorch, LangChain, FAISS Vector DB, Google Gemini API, OpenAI APIs, Streamlit |
+| **Backend & Databases** | Flask, REST APIs, MVC Architecture, MySQL (Relational Schema Design), Google Maps API |
+| **Cloud & Tooling** | AWS Cloud (Certified), Microsoft Azure Essentials, Git & GitHub |
+
+---
+
+### Pinned & Flagship Projects
+
+1. **[DocGenius — AI-Powered PDF & Document RAG Assistant](https://github.com/BhogathiChaitanyaKumarReddy/DocGenius-AI-Assistant)**  
+   `Python` · `Streamlit` · `LangChain` · `FAISS` · `Google Gemini API`  
+   Indexes 100+ page technical PDFs into FAISS vector search for sub-second semantic passage retrieval (`<1s`) and source-grounded answers (`<3s`), reducing hallucination errors by ~50% over keyword search baselines.
+
+2. **[Smart Surplus Food Management & Redistribution System](https://github.com/BhogathiChaitanyaKumarReddy/Surplus-Food-Donation-and-Distribution-System1)**  
+   `Python` · `Flask` · `MySQL` · `REST APIs` · `Google Maps API` · `HTML5/CSS3/JS`  
+   Full-stack MVC web application linking restaurants, NGOs, and delivery partners across 4 role-based dashboards with OTP handover verification, 8+ normalized relational tables validated across 500+ test transactions, and automated spatial routing cutting turnaround by 40%.
+
+3. **[Enhance the RAG Chatbot (Runtime Uploads + Chat Memory)](https://github.com/BhogathiChaitanyaKumarReddy/Enhance-the-RAG-Chatbot-Advanced-)**  
+   `Python` · `Streamlit` · `LangChain` · `FAISS` · `Google Gemini API`  
+   Modular RAG engine supporting incremental live `FAISS.merge_from()` updates for PDFs/CSVs without app restarts alongside `ConversationBufferMemory`.
+
+---
+
+### Connect
+
+- **Portfolio:** [jobs-weld-nine.vercel.app](https://jobs-weld-nine.vercel.app)
+- **LinkedIn:** [linkedin.com/in/chaitanyakumarreddybhogathi](https://linkedin.com/in/chaitanyakumarreddybhogathi)
+- **Email:** [bhogathichaitanya@gmail.com](mailto:bhogathichaitanya@gmail.com)
